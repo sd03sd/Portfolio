@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohd Sahil — Backend Software Engineer</title>
+<meta name="description" content="Portfolio of Mohd Sahil, a backend software engineer working in Java and Python, currently at Tata Consultancy Services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#home" class="brand"><span class="brand-bracket">&lt;</span>Sahil<span class="brand-bracket">/&gt;</span></a>
+
+    <nav class="tabs" id="tabs">
+      <a href="#home" class="tab is-active" data-file="index.html">index.html</a>
+      <a href="#about" class="tab" data-file="about.js">about.js</a>
+      <a href="#experience" class="tab" data-file="experience.log">experience.log</a>
+      <a href="#skills" class="tab" data-file="skills.json">skills.json</a>
+      <a href="#education" class="tab" data-file="education.md">education.md</a>
+      <a href="#work" class="tab" data-file="work">work/</a>
+      <a href="#contact" class="tab" data-file="contact.sh">contact.sh</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="tabs">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="hero wrap">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">// whoami</p>
+      <h1 class="hero-title">Backend systems that stay <span class="accent">simple and reliable.</span></h1>
+      <p class="hero-sub">I'm Mohd Sahil, a backend software engineer working in Java and Python. Currently building a vehicle insurance platform at Tata Consultancy Services.</p>
+      <div class="hero-cta">
+        <a href="#experience" class="btn btn-primary">View experience</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-stack">
+        <span>Java</span><span>Spring Boot</span><span>Python</span><span>SQL</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="terminal" role="img" aria-label="Terminal window showing an animated introduction">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+          <span class="terminal-title">sahil@backend: ~</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="out" id="typeLine1"></p>
+          <p><span class="prompt">$</span> cat role.txt</p>
+          <p class="out" id="typeLine2"></p>
+          <p><span class="prompt">$</span> <span class="cursor" id="cursor">&nbsp;</span></p>
+        </div>
+      </div>
+      <img class="hero-portrait" src="portrait-joyful-young-man.png" alt="Portrait of Mohd Sahil">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about wrap">
+    <p class="eyebrow reveal">// about.js</p>
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <img src="business-man-laptop.png" alt="Illustration of a developer working on a laptop">
+      </div>
+      <div class="about-copy reveal">
+        <h2>Hello, I'm Mohd Sahil</h2>
+        <p>I'm a backend-focused software engineer with hands-on experience in Java and Python. I'm currently an Associate System Engineer at Tata Consultancy Services, working on a vehicle-based insurance system built with Core Java and Spring Boot.</p>
+        <p>I hold a B.E. in Computer Science &amp; Engineering (Hons.), specialized in AI &amp; Machine Learning in association with IBM, from Chandigarh University — with a strong foundation in data structures, object-oriented programming, and software design. I'm comfortable working across the stack and collaborating with cross-functional teams to design, build, test, and troubleshoot scalable applications.</p>
+        <ul class="about-facts">
+          <li><i class="fa-solid fa-server" aria-hidden="true"></i> Backend-focused: Java, Spring Boot, Python</li>
+          <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> B.E. CSE (AI &amp; ML) — Chandigarh University</li>
+          <li><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Comfortable across the stack: Angular, SQL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="experience wrap">
+    <p class="eyebrow reveal">// experience.log</p>
+    <h2 class="section-title reveal">Experience</h2>
+
+    <article class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Associate System Engineer</h3>
+          <p class="exp-company">Tata Consultancy Services · Kolkata, West Bengal, India · On-site</p>
+        </div>
+        <span class="exp-badge">Feb 2026 – Present</span>
+      </div>
+      <p class="exp-project"><span class="tag">Project</span> Vehicle-Based Insurance System</p>
+      <ul class="exp-bullets">
+        <li>Built and maintained backend components using Core Java and Spring Boot to support policy management, claims processing, and insurance workflow logic.</li>
+        <li>Contributed to front-end features using Angular to improve the user experience for policyholders and internal users.</li>
+        <li>Configured and supported ServiceNow modules including CMDB and ITOM for incident, change, and asset management workflows.</li>
+        <li>Used Unix and shell scripting to support automation and day-to-day operational tasks.</li>
+        <li>Collaborated with cross-functional teams — developers, testers, and business analysts — to troubleshoot issues, validate features, and ensure reliable system performance for enterprise clients.</li>
+        <li>Participated in code reviews, testing cycles, and deployment support to maintain application stability and quality.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills wrap">
+    <p class="eyebrow reveal">// skills.json</p>
+    <h2 class="section-title reveal">Skills</h2>
+
+    <div class="grid grid-2">
+      <div class="skill-group reveal">
+        <h3><i class="fa-solid fa-server" aria-hidden="true"></i> Languages &amp; backend</h3>
+        <div class="chips">
+          <span class="chip">Core Java</span><span class="chip">Spring Boot</span><span class="chip">Python</span>
+          <span class="chip">C++</span><span class="chip">Data Structures</span><span class="chip">OOP</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="fa-solid fa-display" aria-hidden="true"></i> Front-end</h3>
+        <div class="chips">
+          <span class="chip">Angular</span><span class="chip">React (basics)</span><span class="chip">HTML5</span>
+          <span class="chip">CSS</span><span class="chip">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="fa-solid fa-building" aria-hidden="true"></i> Enterprise &amp; ITSM</h3>
+        <div class="chips">
+          <span class="chip">ServiceNow</span><span class="chip">CMDB</span><span class="chip">ITOM</span>
+          <span class="chip">IT Service Management</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Database &amp; tools</h3>
+        <div class="chips">
+          <span class="chip">SQL</span><span class="chip">Firebase</span><span class="chip">Git</span>
+          <span class="chip">GitHub</span><span class="chip">Shell Scripting</span><span class="chip">Unix</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="education wrap">
+    <p class="eyebrow reveal">// education.md</p>
+    <h2 class="section-title reveal">Education</h2>
+
+    <ul class="timeline">
+      <li class="timeline-item reveal">
+        <div class="timeline-head">
+          <h3>Bachelor of Engineering (B.E.) — CSE (Hons.), AI &amp; ML</h3>
+          <span class="exp-badge">Sep 2021 – Jul 2025</span>
+        </div>
+        <p class="timeline-meta">Chandigarh University · Grade: 7.92 CGPA</p>
+        <p>Specialization in Artificial Intelligence and Machine Learning, in association with IBM.</p>
+      </li>
+      <li class="timeline-item reveal">
+        <div class="timeline-head">
+          <h3>Intermediate (PCM)</h3>
+          <span class="exp-badge">Apr 2019 – Mar 2020</span>
+        </div>
+        <p class="timeline-meta">S V M I C Sant Pooran Das Nagar · Grade: 76.2%</p>
+      </li>
+      <li class="timeline-item reveal">
+        <div class="timeline-head">
+          <h3>High School</h3>
+          <span class="exp-badge">Apr 2017 – Mar 2018</span>
+        </div>
+        <p class="timeline-meta">S V M I C Sant Pooran Das Nagar · Grade: 86%</p>
+      </li>
+    </ul>
+
+    <h3 class="sub-heading reveal">Volunteering</h3>
+    <article class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Open House Volunteer — Campus Tours &amp; Student Outreach</h3>
+          <p class="exp-company">Chandigarh University</p>
+        </div>
+        <span class="exp-badge">Mar 2023 · 1 mo</span>
+      </div>
+      <ul class="exp-bullets">
+        <li>Welcomed prospective students and families, and answered their questions about academics and campus life.</li>
+        <li>Led campus tours highlighting facilities and student spaces.</li>
+        <li>Shared personal experience as a CSE student to give attendees a relatable, first-hand perspective.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="work wrap">
+    <p class="eyebrow reveal">// work/</p>
+    <h2 class="section-title reveal">Academic &amp; personal projects</h2>
+
+    <div class="grid grid-3">
+      <article class="project reveal">
+        <div class="project-media"><img src="restaurant-review-system.png" alt="Restaurant Review System project preview"></div>
+        <div class="project-info">
+          <h3>Restaurant Review System</h3>
+          <p class="project-meta"><span class="tag">Machine Learning</span> Oct 2023</p>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-media"><img src="movie-recommendation.png" alt="Movie Recommendation System project preview"></div>
+        <div class="project-info">
+          <h3>Movie Recommendation System</h3>
+          <p class="project-meta"><span class="tag">Machine Learning</span> Aug 2023</p>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-media"><img src="ai-chatbot.png" alt="AI Based Chatbot project preview"></div>
+        <div class="project-info">
+          <h3>AI Based Chatbot</h3>
+          <p class="project-meta"><span class="tag">Artificial Intelligence</span> May 2023</p>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-media"><img src="weather-forecast.png" alt="Weather Forecast Website project preview"></div>
+        <div class="project-info">
+          <h3>Weather Forecast Website</h3>
+          <p class="project-meta"><span class="tag">Web design</span> Dec 2021</p>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-media"><img src="qr-scanner.png" alt="QR Code Scanner web app project preview"></div>
+        <div class="project-info">
+          <h3>QR Code Scanner Web App</h3>
+          <p class="project-meta"><span class="tag">Web design</span> Dec 2022</p>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-media"><img src="arduino-robot.png" alt="Arduino Based Robo Car project preview"></div>
+        <div class="project-info">
+          <h3>Arduino Based Robo Car</h3>
+          <p class="project-meta"><span class="tag">Arduino &amp; sensors</span> Apr 2022</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact wrap">
+    <p class="eyebrow reveal">// contact.sh</p>
+    <div class="contact-grid">
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h2>Send a message</h2>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="What's this about?" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="sendBtn">
+          <span>Send message</span>
+        </button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-info reveal">
+        <h2>Get in touch</h2>
+        <p>Open to backend software engineering roles and Java/Python opportunities. Reach out — I read every message myself.</p>
+        <ul class="info-list">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Unnao, Uttar Pradesh, India</li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:shahilmohammad786shm@gmail.com">shahilmohammad786shm@gmail.com</a></li>
+          <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i> <a href="https://linkedin.com/in/mohd-sahil-746610229" target="_blank" rel="noopener">linkedin.com/in/mohd-sahil-746610229</a></li>
+        </ul>
+        <ul class="social-list">
+          <li><a href="https://linkedin.com/in/mohd-sahil-746610229" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
+          <li><a href="mailto:shahilmohammad786shm@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+          <li><a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year"></span> Mohd Sahil.</span>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
